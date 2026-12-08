@@ -17,6 +17,25 @@ const projects = [
   },
   {
     n: '02',
+    title: 'Sign Language Detector',
+    category: 'Machine Learning',
+    description:
+      'A DETR-style object detector that recognizes hello, iloveyou, and thankyou in images and real-time webcam feeds.',
+    tags: ['Python', 'PyTorch', 'DETR', 'OpenCV'],
+    repo: 'https://github.com/manoj2006h/Sign-Language-Detector',
+  },
+  {
+    n: '03',
+    title: 'Predictive Maintenance Copilot',
+    category: 'Industrial AI',
+    description:
+      'An industrial maintenance platform that ingests machine telemetry, predicts failures and anomalies with Random Forest and Isolation Forest models, and explains probable root causes through a Gemini copilot.',
+    tags: ['React', 'FastAPI', 'scikit-learn', 'MongoDB', 'Gemini'],
+    repo: 'https://github.com/manoj2006h/TCS_Project',
+    demo: 'https://assetguard1.manoj2006.in',
+  },
+  {
+    n: '04',
     title: 'Terminal RAG',
     category: 'Retrieval Augmented Generation',
     description:
@@ -25,16 +44,7 @@ const projects = [
     repo: 'https://github.com/manoj2006h/Terminal-RAG',
   },
   {
-    n: '03',
-    title: 'Sign Language Detector',
-    category: 'Computer Vision',
-    description:
-      'A DETR-style object detector that recognizes hello, iloveyou, and thankyou in images and real-time webcam feeds.',
-    tags: ['Python', 'PyTorch', 'DETR', 'OpenCV'],
-    repo: 'https://github.com/manoj2006h/Sign-Language-Detector',
-  },
-  {
-    n: '04',
+    n: '05',
     title: 'SonicFire',
     category: 'AI + IoT Fire Safety',
     description:
