@@ -17,12 +17,13 @@ const projects = [
   },
   {
     n: '02',
-    title: 'Sign Language Detector',
+    title: 'SignLens',
     category: 'Machine Learning',
     description:
       'A DETR-style object detector that recognizes hello, iloveyou, and thankyou in images and real-time webcam feeds.',
     tags: ['Python', 'PyTorch', 'DETR', 'OpenCV'],
-    repo: 'https://github.com/manoj2006h/Sign-Language-Detector',
+    repo: 'https://github.com/manoj2006h/Sign-language-translator.git',
+    demo: 'https://signlens.manojh.in',
   },
   {
     n: '03',
