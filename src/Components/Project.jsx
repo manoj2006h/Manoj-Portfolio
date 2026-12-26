@@ -20,8 +20,8 @@ const projects = [
     title: 'SignLens',
     category: 'Machine Learning',
     description:
-      'A DETR-style object detector that recognizes hello, iloveyou, and thankyou in images and real-time webcam feeds.',
-    tags: ['Python', 'PyTorch', 'DETR', 'OpenCV'],
+      'A browser-based sign language translator that tracks hand landmarks with MediaPipe and classifies eight gestures — hello, I Love You, yes, no, thank you, why, stop, and please — in real time with TensorFlow.js.',
+    tags: ['JavaScript', 'TensorFlow.js', 'MediaPipe', 'OpenCV'],
     repo: 'https://github.com/manoj2006h/Sign-language-translator.git',
     demo: 'https://signlens.manojh.in',
   },
